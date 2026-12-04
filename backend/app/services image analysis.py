@@ -1,5 +1,5 @@
 
-from PIL import Image, UnidentifiedImageError
+from PIL import Image,
 from io import BytesIO
 import hashlib
 
